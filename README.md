@@ -83,7 +83,7 @@ Primero te pregunta qué tan cocinada está la idea, después te aprieta donde e
 
 Déjame un mensaje en [Instagram](https://instagram.com/daniellr) o abre un issue acá. Si te sirvió, cuéntame qué armaste 👀
 
-Más cosas en mi [canal de YouTube](https://www.youtube.com/@daniellrtv) y en [sotos.app/p/daniel](https://sotos.app/p/daniel).
+Los prompts, las guías y todo lo demás están en [github.com/daniellr](https://github.com/daniellr). Más cosas en mi [canal de YouTube](https://www.youtube.com/@daniellrtv) y en [sotos.app/p/daniel](https://sotos.app/p/daniel).
 
 ## Licencia
 
