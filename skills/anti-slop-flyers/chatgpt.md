@@ -45,6 +45,6 @@ Condensada negra gigante sobre amarillo o crema, producto generado al centro con
 ## Cómo hacerlo bien
 - Usa solo el texto que te doy, palabra por palabra.
 - Usa mis fotos tal cual: no las redibujes, no les cambies la luz, no les agregues objetos.
-- Una sola cosa grande, al menos el triple que el resto; los datos juntos y chicos; un tercio vacío.
-- Una o dos tipografías sin efectos; fondo plano; colores sacados de mis fotos o de mis referencias.
+- Que se lea una cosa primero: lo más importante claramente más grande que el resto.
+- La composición, la tipografía y el color salen de mis referencias, no de una plantilla limpia ni de una paleta genérica.
 - Antes de entregar, revisa letra por letra el texto y cuenta las señales de esta lista.
