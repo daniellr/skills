@@ -30,6 +30,8 @@ Busca tres a cinco imágenes de cómo quieres que se sienta: en [Cosmos](https:/
 
 Este paso es el que hace que tu flyer no se parezca al de nadie más. La IA no elige el estilo: lo sacas tú de tus fotos y de tus referencias.
 
+Ojo con darle reglas de diseño fijas ("un tercio vacío", "fondo plano", "una sola tipografía"): le ganan a tus referencias y sale un flyer limpio de manual, que es el cliché que viene después del flyer de ChatGPT. Lo único fijo es el texto y la lista de clichés. Pídele tres versiones y elige.
+
 ## Antes de publicar
 
 - Lee en voz alta cada dato del flyer contra tu texto. ChatGPT cambia fechas, precios y números de teléfono, a veces sin que lo notes.
@@ -91,13 +93,9 @@ Te adjunto mis referencias. De cada una quiero tomar algo distinto:
 - [referencia 2]: [qué me gusta]
 - [referencia 3]: [qué me gusta]
 
-Toma de las referencias el tono y la composición, no sus elementos. Los colores salen de mis fotos y de las referencias, nunca de una paleta genérica.
+Las referencias mandan sobre la composición, la tipografía y el color. La lista del principio solo dice qué clichés no usar, y el texto no cambia.
 
-Reglas:
-- Vertical 4:5.
-- Una sola cosa grande, al menos el triple que el resto. Los datos juntos y chicos. Un tercio del flyer vacío.
-- Una o dos tipografías, sin efectos. Mayúscula solo donde corresponde.
-- Fondo plano.
+Primero dime en una línea qué tomaste de cada referencia. Después haz tres versiones distintas, cada una llevando más lejos una referencia distinta. Puedes usar mis fotos de otra forma (en grande, recortadas, repetidas, de fondo), mezclar tamaños y romper la grilla si la referencia lo hace. Vertical 4:5.
 
 Antes de entregarlo, revisa letra por letra que el texto sea el que te di, cuenta las señales de la lista del principio que quedaron y dime cuáles son.
 ```

@@ -112,7 +112,7 @@ Lo que sale cuando el prompt es seco o la cuenta tiene buen gusto guardado. Se v
 2. **Qué quieres y qué vendes.** El texto exacto (qué, cuándo, dónde, cuánto) y fotos reales de lo que se muestra. La IA hace preguntas antes de diseñar y no propone estilos ni paletas por su cuenta.
 3. **Referencias.** Tres a cinco imágenes elegidas por la persona, idealmente de fuera de su rubro, diciendo qué toma de cada una. Se toma el tono y la composición, no los elementos.
 
-Reglas fijas del diseño: una sola cosa grande, al menos el triple que el resto; datos juntos y chicos; un tercio vacío; una o dos tipografías sin efectos; fondo plano; las fotos se usan tal cual.
+Las referencias mandan sobre la composición, la tipografía y el color. No se agregan reglas fijas de diseño ("un tercio vacío", "fondo plano", "una sola tipografía"): le ganan a las referencias y llevan al flyer limpio de manual de la sección 9. Se piden tres versiones, cada una llevando más lejos una referencia distinta, y la persona elige. Lo único fijo: el texto exacto, las fotos tal cual y nada de este catálogo.
 
 Antes de entregar: revisar letra por letra el texto, contar las señales de este catálogo y nombrarlas. Si el modelo insiste en cambiar el texto, se genera la imagen sin texto y el texto se pone a mano.
 
