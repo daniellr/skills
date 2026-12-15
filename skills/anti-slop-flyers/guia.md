@@ -1,12 +1,17 @@
 # Cómo hacer un flyer con IA que no parezca hecho con IA
 
-Cómo hacer un flyer con IA que no parezca hecho con IA, en tres pasos. Funciona con ChatGPT o con Claude, y no necesitas saber de diseño ni tener una marca armada.
+Tres pasos para hacer un flyer con IA que no parezca hecho con IA. Funciona con ChatGPT, Claude o Claude Design, y no necesitas saber de diseño ni tener una marca armada.
 
-| Antes | Después |
+**Antes.** Esto salió de pedirle a ChatGPT un flyer "llamativo, profesional y moderno" con toda la información del negocio. Tiene ocho de los clichés que delatan a la IA.
+
+<img src="ejemplos/antes.png" alt="El flyer que hizo ChatGPT con un prompt típico" width="420">
+
+**Después.** El mismo flyer con los tres pasos de abajo, en Claude Design: la IA hizo varias versiones a partir de mis fotos y mis referencias, y estas son cuatro.
+
+| | |
 |---|---|
-| ![El flyer que hizo ChatGPT con un prompt típico](ejemplos/antes.png) | ![El mismo flyer con este método](ejemplos/despues.png) |
-
-El de la izquierda salió de pedirle a ChatGPT un flyer "llamativo, profesional y moderno" con toda la información del negocio. Tiene ocho de los clichés que delatan a la IA. El de la derecha salió de los tres pasos de abajo.
+| ![Versión 1](ejemplos/despues-1.png) | ![Versión 2](ejemplos/despues-2.png) |
+| ![Versión 3](ejemplos/despues-3.png) | ![Versión 4](ejemplos/despues-4.png) |
 
 ## Paso 1. Dale a la IA la lista de lo que no tiene que hacer
 
